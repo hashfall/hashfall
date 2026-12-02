@@ -62,9 +62,14 @@
 
 ## 📊 GitHub
 
+## 📊 GitHub
+
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hashfall&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hashfall&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=hashfall&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/0A66C2/hashfall" alt="Gráfico de contribuições" />
 </p>
 
 ## 📫 Vamos conversar?
