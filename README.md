@@ -62,8 +62,6 @@
 
 ## 📊 GitHub
 
-## 📊 GitHub
-
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=hashfall&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
